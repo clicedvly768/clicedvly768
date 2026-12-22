@@ -1,5 +1,3 @@
-I Clicedvly768, Python and C++, Learing Java, Matrix: clicedvly768:matrix.org, Telegram: Clicedvly768, Discord: clicedvly76, можете на мой Linktree зайти хз: https://clc768.neocities.org/ #antivk
-
 [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=clicedvly768)](https://github.com/anuraghazra/github-readme-stats)
 
 <!---
